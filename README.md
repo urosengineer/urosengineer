@@ -31,14 +31,14 @@ I’m interested in complete systems: software where architecture, runtime behav
 
 <p align="center">
   <img
-    src="./profile-3d-contrib/profile-night-green.svg?v=49367745019"
+    src="./profile-3d-contrib/profile-night-green.svg?v=49425842090"
     alt="GitHub 3D Contribution Graph"
   />
 </p>
 
 <p align="center">
   <img
-    src="./profile/streak.svg?v=49367745019"
+    src="./profile/streak.svg?v=49425842090"
     alt="GitHub Contribution Streak"
   />
 </p>
